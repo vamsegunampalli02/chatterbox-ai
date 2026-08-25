@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: chatterbox-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chatterbox
+    username: chatterbox_app
+    password: localdevpassword
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: chatterbox-consumer-group
+      auto-offset-reset: earliest
+
+server:
+  port: 8080
