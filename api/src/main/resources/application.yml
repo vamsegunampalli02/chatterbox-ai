@@ -22,5 +22,9 @@ spring:
       group-id: chatterbox-consumer-group
       auto-offset-reset: earliest
 
+jwt:
+  secret: c2VjcmV0LWtleS1mb3ItY2hhdHRlcmJveC1haS1kZXYtb25seS1kby1ub3QtdXNlLWluLXByb2Q=
+  expiration: 86400000
+
 server:
   port: 8080
